@@ -6,7 +6,7 @@ A clean, production-grade Python CLI application that places **Market**, **Limit
 
 ## Project Structure
 
-
+```
 trading_bot/
 ├── bot/
 │   ├── __init__.py          # Package marker
@@ -20,7 +20,7 @@ trading_bot/
 │   └── limit_order_sample.log
 ├── README.md
 └── requirements.txt
-
+```
 
 ---
 
@@ -123,7 +123,7 @@ python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001 --log-l
 
 ## Sample Output
 
-
+```
 ────────────────────────────────────────────────────────────
   ORDER REQUEST SUMMARY
 ────────────────────────────────────────────────────────────
@@ -147,7 +147,7 @@ python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.001 --log-l
   Time in Force     : GTC
   Client Order ID   : web_abc123
 ────────────────────────────────────────────────────────────
-
+```
   ✔  MARKET order placed successfully!
 
 
